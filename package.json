@@ -1,0 +1,41 @@
+{
+  "name": "adapta-nokto-theme",
+  "displayName": "Adapta Nokto Theme",
+  "publisher": "adapta-theme",
+  "version": "1.0.0",
+  "description": "Adapta Nokto dark theme for VS Code and Zed editors",
+  "scripts": {
+    "convert": "node zed-theme-importer.js themes/adapta-nokto-vscode.json themes/adapta-nokto-zed.json"
+  },
+  "keywords": ["theme", "dark", "vscode", "zed", "adapta", "nokto", "material", "design"],
+  "author": "Adapta Theme",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zoxon/adapta-nokto-theme"
+  },
+  "files": [
+    "themes/",
+    "extension.toml",
+    "README.md",
+    "install-extension.sh",
+    "zed-theme-importer.js",
+    "vscode-to-zed-converter.js",
+    "validate-extension.js"
+  ],
+  "engines": {
+    "vscode": "^1.12.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Adapta Nokto (Custom)",
+        "uiTheme": "vs-dark",
+        "path": "./themes/adapta-nokto-vscode.json"
+      }
+    ]
+  }
+}
