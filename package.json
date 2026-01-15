@@ -7,7 +7,16 @@
   "scripts": {
     "convert": "node zed-theme-importer.js themes/adapta-nokto-vscode.json themes/adapta-nokto-zed.json"
   },
-  "keywords": ["theme", "dark", "vscode", "zed", "adapta", "nokto", "material", "design"],
+  "keywords": [
+    "theme",
+    "dark",
+    "vscode",
+    "zed",
+    "adapta",
+    "nokto",
+    "material",
+    "design"
+  ],
   "author": "Adapta Theme",
   "license": "MIT",
   "repository": {
@@ -32,9 +41,9 @@
   "contributes": {
     "themes": [
       {
-        "label": "Adapta Nokto (Custom)",
+        "label": "Adapta Nokto",
         "uiTheme": "vs-dark",
-        "path": "./themes/adapta-nokto-vscode.json"
+        "path": "./vscode/adapta-nokto.json"
       }
     ]
   }
